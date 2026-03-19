@@ -1,0 +1,87 @@
+/* Nature-style smooth app design */
+:root {
+  --bg: #f1f7ed;
+  --panel: rgba(255, 255, 255, 0.84);
+  --panel-dark: rgba(55, 65, 81, 0.05);
+  --text: #1e293b;
+  --accent: #2f855a;
+  --accent-2: #4a5568;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.app-root {
+  min-height: 100vh;
+  background: radial-gradient(circle at 15% 0%, #d8f5e9 0%, #c8e7d3 30%, #9fbf9f 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  color: var(--text);
+  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+}
+
+.nature-shell {
+  width: min(980px, 100%);
+  background: linear-gradient(to bottom, rgba(255, 255, 255, 0.95), rgba(246, 253, 238, 0.94));
+  border: 1px solid rgba(34, 70, 35, 0.12);
+  border-radius: 28px;
+  box-shadow: 0 18px 48px rgba(36, 82, 45, 0.18);
+  overflow: hidden;
+  backdrop-filter: blur(5px);
+  padding: 1rem;
+}
+
+.hero-header {
+  text-align: center;
+  margin-bottom: 0.4rem;
+  padding: 0.4rem 0.4rem 0.25rem;
+}
+
+.hero-subtitle {
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #3a6f4a;
+  font-weight: 700;
+  margin-bottom: 0.35rem;
+}
+
+.hero-title {
+  margin: 0;
+  font-size: clamp(1.4rem, 3vw, 2rem);
+  color: #1f3d2b;
+  font-weight: 800;
+}
+
+.hero-description {
+  margin: 0.25rem auto 0;
+  max-width: 640px;
+  color: #4d5f43;
+  font-size: 0.95rem;
+}
+
+.demo-card {
+  background: var(--panel);
+  border-radius: 18px;
+  border: 1px solid rgba(58, 97, 65, 0.15);
+  padding: 0.65rem;
+  box-shadow: 0 10px 32px rgba(20, 50, 20, 0.12);
+}
+
+.demo-card h1,
+.demo-card p {
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .nature-shell {
+    padding: 0.9rem;
+  }
+  .demo-card {
+    padding: 0.5rem;
+  }
+}
+
